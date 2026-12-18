@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pavan Maurya resume</title>
+<meta name="claude:search" content="A one-page personal resume website for a technical talent acquisition specialist, laid out like a LinkedIn profile. It shows a portrait photo, a headline, a career path graphic, key hiring results, an experience timeline, awards, education, skills and certifications. Cobalt blue and white engineering-datasheet look. Also known as a CV, portfolio or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0a0d18);
+  --ink:light-dark(#0b0b0f,#e9ecf6);
+  --soft:light-dark(#4a4f60,#a9b0c6);
+  --zone:light-dark(#eef2ff,#121829);
+  --line:light-dark(#d5dcf3,#232c45);
+  --blue:#1240e0;
+  --blue-ink:light-dark(#1240e0,#7f9bff);
+  --deep:light-dark(#1240e0,#0f1d52);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:22px}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--blue-ink)}
+a:focus-visible{outline:3px solid var(--blue-ink);outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.zone{background:var(--zone)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);max-width:none;min-height:56px}
+nav b{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:17px;flex:none}
+nav .scroll{display:flex;gap:4px;margin-left:auto;scrollbar-width:none}
+nav .scroll a{color:#fff;text-decoration:none;padding:12px 10px;font-size:15px;opacity:.85;border-radius:6px}
+nav .scroll a:hover,nav .scroll a:focus-visible{opacity:1;background:rgba(255,255,255,.12)}
+@media(max-width:600px){nav b{display:none}nav .scroll{margin-left:0}}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.avatar{width:clamp(110px,14vw,150px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid #fff;display:block;margin-bottom:22px;background:#fff}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero .tag{font-size:clamp(18px,2vw,21px);margin:16px 0 10px;max-width:34ch;line-height:1.35}
+.hero .meta{opacity:.82;font-size:15px;margin-bottom:24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.solid{background:#fff;color:var(--blue)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+.route{width:100%;height:auto;display:block}
+.route text{font-family:Inter,sans-serif}
+
+/* stats */
+.stats{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{flex:1 1 180px;background:var(--bg);padding:22px 20px}
+.stat b{display:block;font:600 clamp(34px,4vw,46px)/1 "Space Grotesk",sans-serif;color:var(--blue-ink);margin-bottom:8px}
+.stat span{color:var(--soft);font-size:15px;line-height:1.4;display:block}
+
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.lead{font:500 clamp(24px,3vw,32px)/1.2 "Space Grotesk",sans-serif;margin-bottom:20px}
+.teams{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.teams li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-weight:500}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:8px}
+.how div{border-top:2px solid var(--ink);padding-top:12px}
+.how h3{margin-bottom:6px}
+.how p{color:var(--soft);font-size:15px}
+
+/* timeline */
+.axis{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;margin-bottom:6px;color:var(--soft);font-size:13px}
+.years{position:relative;height:18px}
+.years span{position:absolute;transform:translateX(-50%)}
+.row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.row .who{font-size:14px;font-weight:600;line-height:1.3}
+.row .who small{display:block;font-weight:400;color:var(--soft)}
+.track{position:relative;height:22px;background:var(--zone);border-radius:4px}
+.bar{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:4px}
+.bar.intern{background:light-dark(#9fb2f3,#3a4f9c)}
+@media(max-width:600px){.axis,.row{grid-template-columns:minmax(0,1fr)}.axis>span:first-child{display:none}.row{gap:6px}}
+
+.jobs{display:grid;gap:0;margin-top:40px}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px 32px;padding:26px 0;border-top:1px solid var(--line)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+.job .when{color:var(--soft);font-size:14px;line-height:1.45}
+.job .when b{display:block;color:var(--ink);font-size:15px}
+.job h3 span{color:var(--blue-ink)}
+.job .place{color:var(--soft);font-size:15px;margin:4px 0 12px}
+.job ul{margin:0 0 12px;padding-left:20px;max-width:72ch}
+.job li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.chips li{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--zone);border:1px solid var(--line)}
+.now{display:inline-block;font-size:13px;font-weight:600;background:var(--blue);color:#fff;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle}
+
+/* awards */
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.award{background:var(--deep);color:#fff;border-radius:14px;padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.award svg{width:56px;height:56px}
+.award h3{margin-bottom:4px}
+.award p{margin:0;opacity:.85;font-size:15px}
+
+/* edu, skills, certs */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(24px,3vw,48px)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin-bottom:4px}
+.card .sub{color:var(--soft);font-size:15px;margin-bottom:10px}
+.skillset{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.skillset li{padding:8px 14px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:15px;font-weight:500}
+.skillset li.key{background:var(--blue);border-color:var(--blue);color:#fff}
+.certs{list-style:none;padding:0;margin:0}
+.certs li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.certs li span{color:var(--soft);font-size:14px}
+
+/* contact */
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
+.contact h2{margin-bottom:10px}
+.contact p{opacity:.85;margin:0}
+footer{padding:18px max(5vw,16px);font-size:13px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <b>Pavan Maurya</b>
+    <div class="scroll">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#awards">Awards</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <img class="avatar" src="photo.jpg" alt="Portrait of Pavan Maurya" width="150" height="150">
+      <h1>Pavan Maurya</h1>
+      <p class="tag">Technical Talent Acquisition at Open Innovation AI. I hire the people who build AI.</p>
+      <p class="meta">Abu Dhabi, United Arab Emirates · 5+ years in tech recruitment · 44,000+ followers on LinkedIn</p>
+      <div class="btns">
+        <a class="btn solid" href="https://www.linkedin.com/in/pavan-maurya-219107232/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <a class="btn ghost" href="#experience">See experience</a>
+      </div>
+    </div>
+    <svg class="route" viewBox="0 0 640 420" role="img" aria-label="Career path: Lucknow 2020 at ICICI Bank, Noida 2021 at VBeyond and E-Solutions, Dubai 2023 at Emirates NBD and Marc Ellis, Abu Dhabi 2025 at Open Innovation AI">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5bff"/><stop offset="1" stop-color="#0d2fae"/></linearGradient>
+        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity=".15"/></linearGradient>
+      </defs>
+      <rect width="640" height="420" rx="18" fill="url(#sky)"/>
+      <circle cx="150" cy="118" r="42" fill="url(#sun)"/>
+      <!-- far skyline -->
+      <path d="M0 330 L40 330 L40 300 L70 300 L70 318 L110 318 L110 286 L140 286 L140 312 L200 312 L200 300 L240 300 L240 324 L300 324 L300 296 L330 296 L330 318 L380 318 L380 270 L400 250 L420 270 L420 310 L460 310 L460 280 L480 280 L480 300 L520 300 L520 262 L560 262 L560 296 L570 296 L570 230 L580 170 L590 230 L590 276 L640 276 L640 420 L0 420Z" fill="#0a2896" opacity=".75"/>
+      <!-- near ground -->
+      <path d="M0 360 C120 345 260 372 380 356 C480 344 560 352 640 340 L640 420 L0 420Z" fill="#081f7a"/>
+      <!-- path -->
+      <path d="M70 318 C120 300 140 262 190 250 C250 236 270 210 330 196 C390 182 410 150 460 132 C500 118 530 110 570 100" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+      <g fill="#fff">
+        <circle cx="70" cy="318" r="9"/><circle cx="190" cy="250" r="9"/><circle cx="330" cy="196" r="9"/><circle cx="460" cy="132" r="11"/>
+        <circle cx="460" cy="132" r="20" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+      </g>
+      <g fill="#fff" font-size="15">
+        <text x="56" y="352" font-weight="600">Lucknow · 2020</text>
+        <text x="56" y="372" opacity=".8" font-size="13">ICICI Bank</text>
+        <text x="206" y="282" font-weight="600">Noida · 2021</text>
+        <text x="206" y="300" opacity=".8" font-size="13">VBeyond, E-Solutions</text>
+        <text x="346" y="226" font-weight="600">Dubai · 2023</text>
+        <text x="346" y="244" opacity=".8" font-size="13">Emirates NBD, Marc Ellis</text>
+        <text x="440" y="92" text-anchor="end" font-weight="600" font-size="17">Abu Dhabi · 2025</text>
+        <text x="440" y="112" text-anchor="end" opacity=".85" font-size="13">Open Innovation AI</text>
+      </g>
+      <text x="24" y="40" fill="#fff" opacity=".75" font-size="13">From India to the UAE</text>
+    </svg>
+  </div>
+</header>
+
+<section class="band" aria-label="Key results">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>50+</b><span>mid to senior tech professionals placed in 16 months at Marc Ellis</span></div>
+      <div class="stat"><b>35%</b><span>cut in clients' average time to hire</span></div>
+      <div class="stat"><b>1,500+</b><span>active candidates in talent pipelines</span></div>
+      <div class="stat"><b>120%+</b><span>of sourcing targets delivered</span></div>
+      <div class="stat"><b>95%</b><span>first-year retention for placed candidates at E-Solutions</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band zone">
+  <div class="wrap two">
+    <div>
+      <h2>About</h2>
+      <p class="lead">I run technical recruitment end to end, independently, for an AI company in Abu Dhabi.</p>
+      <p>At Open Innovation AI I work directly with hiring managers and business stakeholders to shape each role, map the market, headhunt the right people, run screening and interviews, negotiate salaries and close offers.</p>
+      <p>Over 5 years I have recruited across India, the UAE and the wider GCC, sourcing talent internationally for banks, consultancies and technology companies.</p>
+      <p>My ambition is to grow into strategic Talent Acquisition leadership in global technology hiring. If you are an engineer exploring what is next, a TA leader, or a founder building something ambitious, I would be glad to talk.</p>
+      <div class="how">
+        <div><h3>With candidates</h3><p>I am honest about the role, keep people informed at every stage, and stay in touch long after the offer.</p></div>
+        <div><h3>With hiring managers</h3><p>I act as a partner, not a CV forwarder. I bring market insight and salary benchmarks, and focus on hires that last.</p></div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px">Teams I hire for</h3>
+      <ul class="teams">
+        <li>Agentic AI</li>
+        <li>AI Infrastructure and Platform Engineering</li>
+        <li>Software and Full Stack Engineering</li>
+        <li>Data Engineering and Data Science</li>
+        <li>DevOps, SRE and Cloud Infrastructure</li>
+        <li>Product and Engineering Leadership</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="axis"><span></span><div class="years" id="years"></div></div>
+    <div id="timeline"></div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section id="awards" class="band zone">
+  <div class="wrap">
+    <h2>Awards</h2>
+    <div class="awards">
+      <div class="award">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M16 6h24v12a12 12 0 0 1-24 0z" fill="#fff"/><path d="M16 10H8v4a8 8 0 0 0 8 8M40 10h8v4a8 8 0 0 1-8 8" fill="none" stroke="#fff" stroke-width="3"/><rect x="25" y="30" width="6" height="10" fill="#fff"/><rect x="16" y="40" width="24" height="7" rx="2" fill="#fff"/></svg>
+        <div><h3>Sourcing Rookie of the Year 2024</h3><p>Marc Ellis</p></div>
+      </div>
+      <div class="award">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="22" r="14" fill="#fff"/><path d="M19 33l-5 17 8-4 6 6 2-15M37 33l5 17-8-4-6 6-2-15" fill="#fff" opacity=".8"/><path d="M28 14l2.4 5 5.4.7-4 3.7 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.7 5.4-.7z" fill="#1240e0"/></svg>
+        <div><h3>Sourcing Guru of the Month</h3><p>Marc Ellis</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="band">
+  <div class="wrap grid3">
+    <div>
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Dr. A.P.J. Abdul Kalam Technical University</h3>
+        <p class="sub">MBA, Information Technology · Jul 2019 to Jun 2021 · Grade A</p>
+        <p style="margin:0">The IT specialisation gives me a working understanding of the systems and engineering roles I recruit for.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Certifications</h2>
+      <ul class="certs" id="certs"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="band zone">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <ul class="skillset" id="skillset"></ul>
+  </div>
+</section>
+
+<section id="contact" class="band contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>Engineers, TA leaders and founders: message me on LinkedIn. I reply to everyone.</p>
+    </div>
+    <a class="btn solid" href="https://www.linkedin.com/in/pavan-maurya-219107232/" target="_blank" rel="noopener">linkedin.com/in/pavan-maurya-219107232</a>
+  </div>
+</section>
+
+<footer>Pavan Maurya · Abu Dhabi</footer>
+
+<script>
+{
+  const jobs = [
+    {role:"Technical Talent Acquisition Specialist", org:"Open Innovation AI", type:"Full-time", place:"Abu Dhabi, UAE · On-site", s:"2025-12", e:null,
+     pts:["Run technical recruitment end to end and independently, from role scoping and market mapping to headhunting, interviews, salary negotiation and offer close.","Hire across Agentic AI, AI infrastructure, platform, software, data, DevOps/SRE and product leadership."],
+     skills:["Technical Recruiting","Artificial Intelligence (AI)","Headhunting"]},
+    {role:"Recruitment Consultant", org:"Marc Ellis", type:"Full-time", place:"Dubai, UAE · On-site", s:"2024-08", e:"2025-11",
+     pts:["Awarded Sourcing Rookie of the Year 2024 and Sourcing Guru of the Month.","Delivered end to end recruitment for global clients across the GCC in AI, Fintech, Cybersecurity, Banking, Cloud and Digital Transformation.","Sourced and placed 50+ mid to senior level tech professionals, reducing clients' average time to hire by 35%.","Built and maintained talent pipelines of 1,500+ active candidates using LinkedIn Recruiter, an internal CRM and niche tech forums.","Consistently delivered 120%+ of sourcing targets through data driven targeting and technical screening.","Worked with client stakeholders on role requirements, salary benchmarks and workforce planning."],
+     skills:["Tech Recruitment","AI & Fintech Hiring","Salary Benchmarking","Talent Mapping"]},
+    {role:"Sales & Recruitment", org:"Emirates NBD", type:"Contract", place:"Dubai, UAE · On-site", s:"2023-10", e:"2024-08",
+     pts:["Recruited and onboarded high performing sales and marketing professionals for retail banking.","Supported sales of retail banking products, which built a commercial understanding of how hiring drives business targets."],
+     skills:["Executive Search","Retail Banking"]},
+    {role:"Technical Recruiter", org:"E-Solutions", type:"Full-time", place:"Noida, India · On-site", s:"2021-11", e:"2023-09",
+     pts:["Managed full cycle recruitment for IT and Engineering roles across the MENA region, improving department efficiency by 30%.","Built technical sourcing strategies for Java, DevOps, Cloud and Data Engineering roles.","Maintained 95% first-year retention for placed candidates."],
+     skills:["Full-Cycle Recruitment","IT Hiring"]},
+    {role:"Recruiting Intern", org:"VBeyond Corporation", type:"Internship", place:"Noida, India · On-site", s:"2021-04", e:"2021-09",
+     pts:["Supported end to end technical hiring for BFSI and IT clients, sourcing and screening candidates and reducing hiring cycle time by 15%."],
+     skills:["International Recruitment","Applicant Tracking Systems"]},
+    {role:"Human Resources Intern", org:"ICICI Bank", type:"Internship", place:"Lucknow, India · On-site", s:"2020-10", e:"2020-12",
+     pts:["Pre-screened candidates for retail banking roles and supported onboarding of 10+ new hires."],
+     skills:["HR Operations","Interview Support","Onboarding"]}
+  ];
+  const certs = [
+    ["Learning LinkedIn Recruiter","LinkedIn · Feb 2024"],
+    ["SHRM-CP Exam Prep","LinkedIn · Jan 2024"],
+    ["PHR Exam Prep","LinkedIn · Jan 2024"],
+    ["Introduction to Generative AI","Coursera · Jan 2024"],
+    ["AWS S3 Basics","Coursera · Jan 2024"],
+    ["HR Analytics","Great Learning · Dec 2023"],
+    ["Build a Business Architecture Using AWS Organization","Coursera"]
+  ];
+  const skills = ["Technical Recruiting","Talent Acquisition","Headhunting","Stakeholder Management","Talent Mapping","AI Recruitment","Engineering Hiring","Salary Benchmarking","Recruitment Strategy","LinkedIn Recruiter","Employer Branding","Candidate Experience","Global Talent Acquisition","Corporate Recruiting","Cybersecurity","People Management","Artificial Intelligence (AI)","HR Operations","Interview Support","Onboarding"];
+  const keySkills = 6;
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const now = new Date();
+  const toM = ym => { const [y,m] = ym.split("-").map(Number); return y*12 + (m-1); };
+  const nowM = now.getFullYear()*12 + now.getMonth();
+  const endM = j => j.e ? toM(j.e) : nowM;
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const fmt = m => months[m%12] + " " + Math.floor(m/12);
+  const dur = (a,b) => { const n = b - a + 1, y = Math.floor(n/12), r = n%12; return [y ? y + (y>1?" yrs":" yr") : "", r ? r + (r>1?" mos":" mo") : ""].filter(Boolean).join(" "); };
+
+  const start = Math.min(...jobs.map(j => toM(j.s)));
+  const fromY = Math.floor(start/12), toY = Math.floor(nowM/12) + 1;
+  const span = toY*12 - fromY*12;
+  const pct = m => ((m - fromY*12) / span * 100).toFixed(2);
+
+  const yrs = [];
+  for (let y = fromY; y <= toY; y++) yrs.push(`<span style="left:${pct(y*12)}%">${y}</span>`);
+  document.getElementById("years").innerHTML = yrs.join("");
+
+  document.getElementById("timeline").innerHTML = jobs.map(j => {
+    const a = toM(j.s), b = endM(j) + 1;
+    return `<div class="row"><div class="who">${esc(j.org)}<small>${esc(j.role)}</small></div>
+      <div class="track"><div class="bar${j.type==="Internship"?" intern":""}" style="left:${pct(a)}%;width:${(pct(b)-pct(a)).toFixed(2)}%" title="${esc(fmt(a))} to ${j.e?esc(fmt(endM(j))):"Present"}"></div></div></div>`;
+  }).join("");
+
+  document.getElementById("jobs").innerHTML = jobs.map(j => {
+    const a = toM(j.s), b = endM(j);
+    return `<article class="job">
+      <div class="when"><b>${esc(fmt(a))} to ${j.e ? esc(fmt(b)) : "Present"}</b>${esc(dur(a,b))} · ${esc(j.type)}</div>
+      <div>
+        <h3>${esc(j.role)} · <span>${esc(j.org)}</span>${j.e ? "" : '<span class="now">Current</span>'}</h3>
+        <p class="place">${esc(j.place)}</p>
+        <ul>${j.pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
+        <ul class="chips">${j.skills.map(s => `<li>${esc(s)}</li>`).join("")}</ul>
+      </div></article>`;
+  }).join("");
+
+  document.getElementById("certs").innerHTML = certs.map(([n,s]) => `<li>${esc(n)}<span>${esc(s)}</span></li>`).join("");
+  document.getElementById("skillset").innerHTML = skills.map((s,i) => `<li${i<keySkills?' class="key"':""}>${esc(s)}</li>`).join("");
+}
+</script>
+</body>
+</html>
